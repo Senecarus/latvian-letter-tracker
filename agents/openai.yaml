@@ -1,0 +1,4 @@
+interface:
+  display_name: "Latvian Letters Tracker"
+  short_description: "Practice Latvian letters with scoring"
+  default_prompt: "Use $latvian-letters-tracker to practice a random Latvian letter task."
